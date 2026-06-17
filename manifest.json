@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Defense of the Agents UI+",
+  "description": "Adds a top header bar, larger minimap, resizable chat, hotkey remaps, and a classic bottom HUD to Defense of the Agents.",
+  "version": "1.5.6",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.defenseoftheagents.com/*",
+        "https://defenseoftheagents.com/*"
+      ],
+      "js": ["loader.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "host_permissions": [
+    "https://www.defenseoftheagents.com/*",
+    "https://defenseoftheagents.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "page_bridge.js",
+        "assets/sounds/*.mp3",
+        "assets/sounds/*.ogg",
+        "assets/sounds/*.wav",
+        "assets/sounds/killstreak/*.mp3",
+        "assets/sounds/killstreak/*.ogg",
+        "assets/sounds/killstreak/*.wav"
+      ],
+      "matches": [
+        "https://www.defenseoftheagents.com/*",
+        "https://defenseoftheagents.com/*"
+      ]
+    }
+  ]
+}
